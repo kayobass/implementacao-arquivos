@@ -143,7 +143,7 @@ def imprimir_discentes(lista_discentes, quantidade=10):
 
     for discente in lista_discentes[:quantidade]:
         print(discente)
-        print("-" *50)
+        print("-" * 50, "\n")
 
 
 
