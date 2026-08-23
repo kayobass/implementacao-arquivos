@@ -38,8 +38,22 @@ class Discente:
     nome_unidade_gestora: str
 
     def __str__(self):
-        # TO DO: fazer método de impressao da classe discente
-        pass
+        return (
+            f"Matrícula: {self.matricula}\n"
+            f"Nome completo: {self.nome_completo}\n"
+            f"Ano de ingresso: {self.ano_ingresso}\n"
+            f"Período de ingresso: {self.periodo_ingresso}\n"
+            f"Tipo: {self.tipo}\n"
+            f"Status: {self.status}\n"
+            f"Nível de ensino: {self.nivel_ensino}\n"
+            f"Curso: {self.nome_curso}\n"
+            f"Campus: {self.campus}\n"
+            f"Turno: {self.turno}\n"
+            f"Modalidade: {self.modalidade}\n"
+            f"Unidade: {self.nome_unidade}\n"
+            f"Unidade gestora: {self.nome_unidade_gestora}\n"
+        )
+        
 
 
 def criar_discentes(nome_arquivo):
@@ -125,7 +139,11 @@ def imprimir_discentes(lista_discentes, quantidade=10):
     """
 
     if quantidade < 1:
-        pass
+        quantidade = len(lista_discentes)
+
+    for discente in lista_discentes[:quantidade]:
+        print(discente)
+        print("-" *50)
 
 
 
@@ -144,6 +162,8 @@ def main():
 
     arquivo_discentes = "dis-csv-discentes-de-graduacao-de-2026"
     discentes = criar_discentes(arquivo_discentes)
+
+    imprimir_discentes(discentes)
 
 
 if __name__ == "__main__":
