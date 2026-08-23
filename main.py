@@ -154,7 +154,10 @@ def exportar_discentes(lista_discentes, nome_arquivo="discentes"):
         lista_discentes (list[Discente]): Lista de objetos Discente a serem salvos.
         nome_arquivo (str, opcional): Nome do arquivo TXT (sem extensão) de destino. O valor padrão é: discentes.
     """
-    pass
+    with open(f"{nome_arquivo}.txt", "w", encoding="utf-8") as arquivo:
+        for discente in lista_discentes:
+            arquivo.write(str(discente))
+            arquivo.write("-" * 50 + "\n")
 
 
 def main():
@@ -164,6 +167,8 @@ def main():
     discentes = criar_discentes(arquivo_discentes)
 
     imprimir_discentes(discentes)
+
+    exportar_discentes(discentes)
 
 
 if __name__ == "__main__":
