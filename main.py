@@ -61,8 +61,8 @@ def criar_discentes(nome_arquivo):
             for linha in leitor:
                 matricula = linha["matricula"]
                 nome_completo = linha["nome_discente"]
-                ano_ingresso = linha["ano_ingresso"]
-                periodo_ingresso = linha["periodo_ingresso"]
+                ano_ingresso = int(linha["ano_ingresso"])
+                periodo_ingresso = int(linha["periodo_ingresso"])
                 tipo = linha["tipo_discente"]
                 status = linha["status_discente"]
                 nivel_ensino = linha["nivel_ensino"]
