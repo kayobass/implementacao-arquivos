@@ -40,18 +40,18 @@ class Discente:
     def __str__(self):
         return (
             f"Matrícula: {self.matricula}\n"
-            f"Nome completo: {self.nome_completo}\n"
-            f"Ano de ingresso: {self.ano_ingresso}\n"
-            f"Período de ingresso: {self.periodo_ingresso}\n"
+            f"Nome Completo: {self.nome_completo}\n"
+            f"Ano de Ingresso: {self.ano_ingresso}\n"
+            f"Período de Ingresso: {self.periodo_ingresso}\n"
             f"Tipo: {self.tipo}\n"
             f"Status: {self.status}\n"
-            f"Nível de ensino: {self.nivel_ensino}\n"
+            f"Nível de Ensino: {self.nivel_ensino}\n"
             f"Curso: {self.nome_curso}\n"
             f"Campus: {self.campus}\n"
             f"Turno: {self.turno}\n"
             f"Modalidade: {self.modalidade}\n"
             f"Unidade: {self.nome_unidade}\n"
-            f"Unidade gestora: {self.nome_unidade_gestora}\n"
+            f"Unidade Gestora: {self.nome_unidade_gestora}\n"
         )
         
 
